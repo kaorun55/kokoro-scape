@@ -1,0 +1,10 @@
+node_modules/
+*.app/
+.DS_Store
+.env
+.env.*
+*.log
+*.mp4
+!docs/KokoroScape.mp4
+.venv/
+__pycache__/
