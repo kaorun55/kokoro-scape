@@ -1,3 +1,5 @@
+<img align="right" src="assets/AppIcon.png" width="110" alt="KokoroScape" />
+
 # KokoroScape
 
 「ちょっと疲れた」「ほっとしたい」「ぼーっと眺めたい」。そんな気分を選ぶと、歩いたり、空を飛んだりできる小さな3Dの世界が生まれます。日本語で使えるmacOS向けのデモアプリです。
@@ -79,6 +81,10 @@ KOKOROSCAPE_CODEX="$(command -v codex)" ./KokoroScape.app/Contents/MacOS/KokoroS
 - 動作確認環境はApple Silicon、macOS 27.2、Swift 6.4.2、Node.js 22.23.4、Codex CLI 0.172.0です。
 - 現在はmacOS専用です。QuestやWebXRには対応していません。移動は自由飛行で、壁との衝突判定はありません。地形は陸地と湖の2種類です。宝探しのルールと宝石の配置はアプリ側で固定しています。
 
+## Quest・Apple Vision Proへの拡張案
+
+[XR版の構成案](docs/xr-architecture.md) に、Macで空間を生成し、各ヘッドセットで描画する仕組みと検証手順をまとめました。現在は設計段階です。
+
 ## ライセンス
 
-[ISC](LICENSE) · Three.jsの[MITライセンス](https://github.com/mrdoob/three.js/blob/r180/LICENSE)はビルド時にアプリにも同梱します。
+[MIT](LICENSE) · Three.jsの[MITライセンス](https://github.com/mrdoob/three.js/blob/r180/LICENSE)はビルド時にアプリにも同梱します。

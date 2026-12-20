@@ -54,17 +54,7 @@ function logo(x, y, scale = 1) {
   pen.save();
   pen.translate(x, y);
   pen.scale(scale, scale);
-  pen.strokeStyle = "#fff";
-  pen.lineWidth = 2.5;
-  for (const rot of [-0.65, 0.65]) {
-    pen.beginPath();
-    pen.ellipse(0, 0, 29, 12, rot, 0, Math.PI * 2);
-    pen.stroke();
-  }
-  pen.beginPath();
-  pen.arc(0, 0, 4, 0, Math.PI * 2);
-  pen.fillStyle = "white";
-  pen.fill();
+  pen.drawImage(document.getElementById("app-icon"), -36, -36, 72, 72);
   label("KokoroScape", 42, 1, 42, "white", 700, "left");
   pen.restore();
 }

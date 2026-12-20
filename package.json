@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "3つの質問から歩き回れる3D空間を作るmacOSアプリ",
   "repository": "github:kaorun55/kokoro-scape",
-  "license": "ISC",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
